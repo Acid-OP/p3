@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "code-guardian",
   "private": true,
   "scripts": {
     "build": "turbo run build",
